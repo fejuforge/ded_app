@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "classes": [
+    {
+      "id": "fighter",
+      "name": "Guerriero",
+      "hit_die": 10,
+      "base_skill_points": 2,
+      "class_skills": [
+        "climb",
+        "jump",
+        "swim",
+        "ride",
+        "intimidate"
+      ],
+      "base_attack_progression": "full",
+      "fortitude_save_progression": "good",
+      "reflex_save_progression": "poor",
+      "will_save_progression": "poor",
+      "proficiencies": {
+        "armor": ["light", "medium", "heavy", "shields"],
+        "weapons": ["simple", "martial"]
+      },
+      "notes": [
+        "Classe marziale base"
+      ]
+    },
+    {
+      "id": "rogue",
+      "name": "Ladro",
+      "hit_die": 6,
+      "base_skill_points": 8,
+      "class_skills": [
+        "balance",
+        "bluff",
+        "climb",
+        "disable_device",
+        "escape_artist",
+        "hide",
+        "listen",
+        "move_silently",
+        "open_lock",
+        "search",
+        "spot",
+        "tumble",
+        "use_magic_device"
+      ],
+      "base_attack_progression": "medium",
+      "fortitude_save_progression": "poor",
+      "reflex_save_progression": "good",
+      "will_save_progression": "poor",
+      "proficiencies": {
+        "armor": ["light"],
+        "weapons": ["simple", "hand_crossbow", "rapier", "sap", "shortbow", "short_sword"]
+      },
+      "notes": [
+        "Classe focalizzata su abilita e furtivita"
+      ]
+    }
+  ]
+}

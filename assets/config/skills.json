@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "skills": [
+    { "id": "balance", "name": "Equilibrio", "key_ability": "dex", "armor_check_penalty": true, "trained_only": false },
+    { "id": "bluff", "name": "Raggirare", "key_ability": "cha", "armor_check_penalty": false, "trained_only": false },
+    { "id": "climb", "name": "Scalare", "key_ability": "str", "armor_check_penalty": true, "trained_only": false },
+    { "id": "disable_device", "name": "Disattivare Congegni", "key_ability": "int", "armor_check_penalty": false, "trained_only": true },
+    { "id": "escape_artist", "name": "Fuga Artista", "key_ability": "dex", "armor_check_penalty": true, "trained_only": false },
+    { "id": "hide", "name": "Nascondersi", "key_ability": "dex", "armor_check_penalty": true, "trained_only": false },
+    { "id": "intimidate", "name": "Intimidire", "key_ability": "cha", "armor_check_penalty": false, "trained_only": false },
+    { "id": "jump", "name": "Saltare", "key_ability": "str", "armor_check_penalty": true, "trained_only": false },
+    { "id": "listen", "name": "Ascoltare", "key_ability": "wis", "armor_check_penalty": false, "trained_only": false },
+    { "id": "move_silently", "name": "Muoversi Silenziosamente", "key_ability": "dex", "armor_check_penalty": true, "trained_only": false },
+    { "id": "open_lock", "name": "Scassinare Serrature", "key_ability": "dex", "armor_check_penalty": false, "trained_only": true },
+    { "id": "ride", "name": "Cavalcare", "key_ability": "dex", "armor_check_penalty": false, "trained_only": false },
+    { "id": "search", "name": "Cercare", "key_ability": "int", "armor_check_penalty": false, "trained_only": false },
+    { "id": "spot", "name": "Osservare", "key_ability": "wis", "armor_check_penalty": false, "trained_only": false },
+    { "id": "swim", "name": "Nuotare", "key_ability": "str", "armor_check_penalty": true, "trained_only": false },
+    { "id": "tumble", "name": "Acrobazia", "key_ability": "dex", "armor_check_penalty": true, "trained_only": true },
+    { "id": "use_magic_device", "name": "Utilizzare Oggetti Magici", "key_ability": "cha", "armor_check_penalty": false, "trained_only": true }
+  ]
+}

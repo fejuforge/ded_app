@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "races": [
+    {
+      "id": "human",
+      "name": "Umano",
+      "size": "medium",
+      "speed": 9,
+      "ability_modifiers": {
+        "str": 0,
+        "dex": 0,
+        "con": 0,
+        "int": 0,
+        "wis": 0,
+        "cha": 0
+      },
+      "extra_feat_at_level_1": true,
+      "extra_skill_points_per_level": 1,
+      "notes": [
+        "Talento bonus al 1 livello",
+        "1 punto abilita extra per livello"
+      ]
+    },
+    {
+      "id": "orc",
+      "name": "Orco",
+      "size": "medium",
+      "speed": 9,
+      "ability_modifiers": {
+        "str": 4,
+        "dex": 0,
+        "con": 0,
+        "int": -2,
+        "wis": 0,
+        "cha": -2
+      },
+      "extra_feat_at_level_1": false,
+      "extra_skill_points_per_level": 0,
+      "notes": [
+        "Forza brutale, meno brillante sul piano mentale e sociale"
+      ]
+    }
+  ]
+}
